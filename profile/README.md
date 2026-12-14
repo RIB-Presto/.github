@@ -6,7 +6,7 @@ Todo el contenido se publica bajo **The Unlicense** (dominio público): puedes c
 
 ---
 
-## 🧭 ¿Por dónde empiezo?
+## ¿Por dónde empiezo?
 
 | Quiero… | Repositorio | Tecnología |
 | ------- | ----------- | ---------- |
@@ -19,13 +19,13 @@ Todo el contenido se publica bajo **The Unlicense** (dominio público): puedes c
 
 ---
 
-## 🖥️ Complementos VBScript (Presto de escritorio)
+## Complementos VBScript (Presto de escritorio)
 
 Scripts que se ejecutan desde los complementos de Presto y trabajan sobre la obra abierta: corregir datos, recodificar, exportar a Excel o PDF, generar informes, etc.
 
 Requieren Presto en Windows con VBScript habilitado.
 
-## ☁️ Web API de Presto (Presto Cloud)
+## Web API de Presto (Presto Cloud)
 
 El Web API permite trabajar con Presto Cloud desde otras aplicaciones: iniciar sesión, navegar por carpetas y archivos, abrir obras y leer o escribir datos.
 
@@ -39,6 +39,6 @@ Requieren acceso a un servidor con el Web API de Presto y credenciales válidas.
 
 ---
 
-## 📄 Licencia
+## Licencia
 
 [The Unlicense](https://unlicense.org/): software libre de dominio público.
